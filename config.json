@@ -1,0 +1,97 @@
+{
+  "trialDays": 7,
+  "subscriptionPrice": 15000,
+  "cardNumber": "0000 0000 0000 0000",
+  "cardHolder": "ISM FAMILIYA",
+  "telegram": "",
+  "latestBuild": 1,
+  "apkUrl": "",
+  "changelog": "",
+  "operators": [
+    {
+      "id": "tokbor",
+      "name": "TOKBOR",
+      "match": [
+        "tokbor",
+        "tok bor"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=TOKBOR&c=apps"
+    },
+    {
+      "id": "megawatt",
+      "name": "Megawatt Energy",
+      "match": [
+        "megawatt"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Megawatt%20Energy&c=apps"
+    },
+    {
+      "id": "spectre",
+      "name": "Spectre Energy",
+      "match": [
+        "spectre"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Spectre%20Energy&c=apps"
+    },
+    {
+      "id": "kwatt",
+      "name": "K WATT",
+      "match": [
+        "k watt",
+        "kwatt",
+        "k-watt"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=K%20WATT&c=apps"
+    },
+    {
+      "id": "mustang",
+      "name": "Mustang Energy",
+      "match": [
+        "mustang"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Mustang%20Energy&c=apps"
+    },
+    {
+      "id": "beon",
+      "name": "Beon",
+      "match": [
+        "beon"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Beon&c=apps"
+    },
+    {
+      "id": "trianon",
+      "name": "Trianon Energy",
+      "match": [
+        "trianon"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Trianon%20Energy&c=apps"
+    },
+    {
+      "id": "voltauto",
+      "name": "Volt Auto",
+      "match": [
+        "volt auto",
+        "voltauto"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Volt%20Auto&c=apps"
+    },
+    {
+      "id": "urban",
+      "name": "Urban Power",
+      "match": [
+        "urban"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=Urban%20Power&c=apps"
+    },
+    {
+      "id": "energo",
+      "name": "EnerGo",
+      "match": [
+        "energo"
+      ],
+      "playUrl": "https://play.google.com/store/search?q=EnerGo&c=apps"
+    }
+  ],
+  "stations": []
+}
