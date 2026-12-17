@@ -1,97 +1,2062 @@
 {
-  "trialDays": 7,
-  "subscriptionPrice": 15000,
-  "cardNumber": "5614 6812 6403 0259",
-  "cardHolder": "Z. A.",
-  "telegram": "kazzakh",
-  "latestBuild": 1,
-  "apkUrl": "https://github.com/ztime-hub/zaryad-data/raw/main/zaryad.apk",
-  "changelog": "",
-  "operators": [
-    {
-      "id": "tokbor",
-      "name": "TOKBOR",
-      "match": [
-        "tokbor",
-        "tok bor"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=TOKBOR&c=apps"
-    },
-    {
-      "id": "megawatt",
-      "name": "Megawatt Energy",
-      "match": [
-        "megawatt"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Megawatt%20Energy&c=apps"
-    },
-    {
-      "id": "spectre",
-      "name": "Spectre Energy",
-      "match": [
-        "spectre"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Spectre%20Energy&c=apps"
-    },
-    {
-      "id": "kwatt",
-      "name": "K WATT",
-      "match": [
-        "k watt",
-        "kwatt",
-        "k-watt"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=K%20WATT&c=apps"
-    },
-    {
-      "id": "mustang",
-      "name": "Mustang Energy",
-      "match": [
-        "mustang"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Mustang%20Energy&c=apps"
-    },
-    {
-      "id": "beon",
-      "name": "Beon",
-      "match": [
-        "beon"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Beon&c=apps"
-    },
-    {
-      "id": "trianon",
-      "name": "Trianon Energy",
-      "match": [
-        "trianon"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Trianon%20Energy&c=apps"
-    },
-    {
-      "id": "voltauto",
-      "name": "Volt Auto",
-      "match": [
-        "volt auto",
-        "voltauto"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Volt%20Auto&c=apps"
-    },
-    {
-      "id": "urban",
-      "name": "Urban Power",
-      "match": [
-        "urban"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=Urban%20Power&c=apps"
-    },
-    {
-      "id": "energo",
-      "name": "EnerGo",
-      "match": [
-        "energo"
-      ],
-      "playUrl": "https://play.google.com/store/search?q=EnerGo&c=apps"
-    }
-  ],
-  "stations": []
+ "trialDays": 7,
+ "subscriptionPrice": 15000,
+ "cardNumber": "5614 6812 6403 0259",
+ "cardHolder": "Z. A.",
+ "telegram": "kazzakh",
+ "latestBuild": 1,
+ "apkUrl": "https://github.com/ztime-hub/zaryad-data/raw/main/zaryad.apk",
+ "changelog": "",
+ "operators": [
+  {
+   "id": "tokbor",
+   "name": "TOKBOR",
+   "match": [
+    "tokbor",
+    "tok bor"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=TOKBOR&c=apps"
+  },
+  {
+   "id": "megawatt",
+   "name": "Megawatt Energy",
+   "match": [
+    "megawatt"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Megawatt%20Energy&c=apps"
+  },
+  {
+   "id": "spectre",
+   "name": "Spectre Energy",
+   "match": [
+    "spectre"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Spectre%20Energy&c=apps"
+  },
+  {
+   "id": "kwatt",
+   "name": "K WATT",
+   "match": [
+    "k watt",
+    "kwatt",
+    "k-watt"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=K%20WATT&c=apps"
+  },
+  {
+   "id": "mustang",
+   "name": "Mustang Energy",
+   "match": [
+    "mustang"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Mustang%20Energy&c=apps"
+  },
+  {
+   "id": "beon",
+   "name": "Beon",
+   "match": [
+    "beon"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Beon&c=apps"
+  },
+  {
+   "id": "trianon",
+   "name": "Trianon Energy",
+   "match": [
+    "trianon"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Trianon%20Energy&c=apps"
+  },
+  {
+   "id": "voltauto",
+   "name": "Volt Auto",
+   "match": [
+    "volt auto",
+    "voltauto"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Volt%20Auto&c=apps"
+  },
+  {
+   "id": "urban",
+   "name": "Urban Power",
+   "match": [
+    "urban"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Urban%20Power&c=apps"
+  },
+  {
+   "id": "energo",
+   "name": "EnerGo",
+   "match": [
+    "energo"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=EnerGo&c=apps"
+  },
+  {
+   "id": "greente",
+   "name": "GreenTE",
+   "match": [
+    "greente",
+    "green te"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=GreenTE&c=apps"
+  },
+  {
+   "id": "toshelektro",
+   "name": "Toshelektroapparat",
+   "match": [
+    "toshelektro",
+    "tashelektro"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Toshelektroapparat&c=apps"
+  },
+  {
+   "id": "ndcharger",
+   "name": "ND Charger",
+   "match": [
+    "nd charger",
+    "ndcharger"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=ND%20Charger&c=apps"
+  },
+  {
+   "id": "protok",
+   "name": "PRO-TOK",
+   "match": [
+    "pro-tok",
+    "protok"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=PRO-TOK&c=apps"
+  },
+  {
+   "id": "tezroq",
+   "name": "Tezroq",
+   "match": [
+    "tezroq"
+   ],
+   "playUrl": "https://play.google.com/store/search?q=Tezroq&c=apps"
+  }
+ ],
+ "stations": [
+  {
+   "id": "osm2",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ029)",
+   "lat": 41.312018,
+   "lng": 69.285086,
+   "price": null,
+   "connectors": "GB/T DC",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm3",
+   "operatorId": "greente",
+   "name": "GreenTE",
+   "lat": 40.906957,
+   "lng": 69.797152,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm4",
+   "operatorId": "greente",
+   "name": "GreenTE",
+   "lat": 41.326394,
+   "lng": 69.211598,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm5",
+   "operatorId": "toshelektro",
+   "name": "TOSHELECTROAPPARAT",
+   "lat": 41.237322,
+   "lng": 69.214223,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm6",
+   "operatorId": "toshelektro",
+   "name": "TOSHELECTROAPPARAT",
+   "lat": 41.308224,
+   "lng": 69.276451,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm7",
+   "operatorId": "greente",
+   "name": "GreenTE",
+   "lat": 41.328373,
+   "lng": 69.285014,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm8",
+   "operatorId": "greente",
+   "name": "GreenTE",
+   "lat": 41.276403,
+   "lng": 69.302321,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm9",
+   "operatorId": "greente",
+   "name": "GreenTE",
+   "lat": 41.278584,
+   "lng": 69.306708,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm10",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ287)",
+   "lat": 41.279884,
+   "lng": 69.218715,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm11",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ064)",
+   "lat": 41.275537,
+   "lng": 69.223712,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm12",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ450)",
+   "lat": 41.282654,
+   "lng": 69.222478,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm13",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ002)",
+   "lat": 41.312967,
+   "lng": 69.332091,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm14",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ334 UZ416)",
+   "lat": 41.339325,
+   "lng": 69.177971,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm15",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ004)",
+   "lat": 41.328121,
+   "lng": 69.265507,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm16",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ046)",
+   "lat": 41.328368,
+   "lng": 69.265231,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm17",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ126)",
+   "lat": 41.328381,
+   "lng": 69.265311,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm18",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ005)",
+   "lat": 41.33955,
+   "lng": 69.254603,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm19",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ006)",
+   "lat": 41.339573,
+   "lng": 69.254531,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm20",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ007)",
+   "lat": 41.303987,
+   "lng": 69.322165,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm21",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ011)",
+   "lat": 41.349427,
+   "lng": 69.178046,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm22",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ014)",
+   "lat": 41.328874,
+   "lng": 69.313324,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm23",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ015)",
+   "lat": 41.356006,
+   "lng": 69.203968,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm24",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ390)",
+   "lat": 41.349126,
+   "lng": 69.166237,
+   "price": 2850,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm25",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ174 UZ415)",
+   "lat": 41.348337,
+   "lng": 69.237923,
+   "price": null,
+   "connectors": "GB/T DC + AC (gibrid)",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm26",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ079 UZ414)",
+   "lat": 41.307214,
+   "lng": 69.295682,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm27",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ139 UZ419 UZ420)",
+   "lat": 41.372015,
+   "lng": 69.286485,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm30",
+   "operatorId": "greente",
+   "name": "GreenTE",
+   "lat": 41.360687,
+   "lng": 69.286832,
+   "price": null,
+   "connectors": "120 kVt",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm32",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ437 UZ459)",
+   "lat": 41.313361,
+   "lng": 69.331252,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm33",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ072)",
+   "lat": 41.314202,
+   "lng": 69.328415,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm34",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ463)",
+   "lat": 41.324404,
+   "lng": 69.26677,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm35",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ345)",
+   "lat": 41.349032,
+   "lng": 69.180041,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm36",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ255 UZ485)",
+   "lat": 41.334531,
+   "lng": 69.164129,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm37",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ481 UZ505)",
+   "lat": 41.330088,
+   "lng": 69.239121,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm38",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ400)",
+   "lat": 41.266275,
+   "lng": 69.315137,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm39",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ504)",
+   "lat": 41.273538,
+   "lng": 69.333542,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm40",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ031)",
+   "lat": 41.309766,
+   "lng": 69.29853,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm41",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ032)",
+   "lat": 41.367097,
+   "lng": 69.290912,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm42",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ128)",
+   "lat": 41.367434,
+   "lng": 69.290609,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm43",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ036)",
+   "lat": 41.258241,
+   "lng": 69.193984,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm44",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ037)",
+   "lat": 41.354622,
+   "lng": 69.354841,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm45",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ038)",
+   "lat": 41.277923,
+   "lng": 69.197877,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm46",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ055)",
+   "lat": 41.200264,
+   "lng": 69.233924,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm47",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ051)",
+   "lat": 41.327493,
+   "lng": 69.293273,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm48",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ057)",
+   "lat": 41.318247,
+   "lng": 69.280955,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm49",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ042)",
+   "lat": 41.288212,
+   "lng": 69.285275,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm50",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ049)",
+   "lat": 41.347868,
+   "lng": 69.285863,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm51",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ062)",
+   "lat": 41.356202,
+   "lng": 69.33509,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm52",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ063)",
+   "lat": 41.366491,
+   "lng": 69.286282,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm53",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ070)",
+   "lat": 41.25488,
+   "lng": 69.196869,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm54",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ069)",
+   "lat": 41.204302,
+   "lng": 69.23668,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm55",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ074)",
+   "lat": 41.323576,
+   "lng": 69.283159,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm56",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ077)",
+   "lat": 40.902648,
+   "lng": 69.642465,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm57",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ087)",
+   "lat": 41.27284,
+   "lng": 69.169209,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm58",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ084 UZ087)",
+   "lat": 41.310881,
+   "lng": 69.28276,
+   "price": null,
+   "connectors": "80/200 kVt",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm59",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ100)",
+   "lat": 41.271636,
+   "lng": 69.202189,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm60",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ102)",
+   "lat": 41.36761,
+   "lng": 69.329937,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm61",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ105)",
+   "lat": 41.28806,
+   "lng": 69.249309,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm62",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ106 UZ107)",
+   "lat": 41.27994,
+   "lng": 69.269029,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm63",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ108)",
+   "lat": 41.320925,
+   "lng": 69.363391,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm64",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ109)",
+   "lat": 41.366255,
+   "lng": 69.316674,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm65",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ112)",
+   "lat": 41.265237,
+   "lng": 69.243476,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm66",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ110)",
+   "lat": 41.307242,
+   "lng": 69.352015,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm67",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ111)",
+   "lat": 41.386683,
+   "lng": 69.458338,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm68",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ113)",
+   "lat": 41.359398,
+   "lng": 69.278292,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm69",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ115)",
+   "lat": 41.304122,
+   "lng": 69.306612,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm70",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ114)",
+   "lat": 41.227148,
+   "lng": 69.1475,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm71",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ116)",
+   "lat": 41.305061,
+   "lng": 69.252656,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm72",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ120)",
+   "lat": 41.241115,
+   "lng": 69.212424,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm73",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ122)",
+   "lat": 41.240774,
+   "lng": 69.212159,
+   "price": null,
+   "connectors": "GB/T AC",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm74",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ125)",
+   "lat": 41.343982,
+   "lng": 69.19922,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm75",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ129)",
+   "lat": 41.34545,
+   "lng": 69.2045,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm76",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ130)",
+   "lat": 41.343719,
+   "lng": 69.205472,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm77",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ135)",
+   "lat": 41.330903,
+   "lng": 69.271463,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm78",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ138)",
+   "lat": 41.309847,
+   "lng": 69.272373,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm79",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ145 UZ194)",
+   "lat": 41.292873,
+   "lng": 69.210751,
+   "price": null,
+   "connectors": "120/160 kVt",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm80",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ403)",
+   "lat": 41.292669,
+   "lng": 69.210627,
+   "price": null,
+   "connectors": "GB/T DC + AC (gibrid)",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm81",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ144)",
+   "lat": 41.203558,
+   "lng": 69.234911,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm82",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ149 UZ197)",
+   "lat": 41.30883,
+   "lng": 69.242459,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm83",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ412)",
+   "lat": 41.308923,
+   "lng": 69.242752,
+   "price": null,
+   "connectors": "GB/T DC + AC (gibrid)",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm84",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ148)",
+   "lat": 41.297677,
+   "lng": 69.175081,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm85",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ147)",
+   "lat": 41.248012,
+   "lng": 69.325713,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm86",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ151 UZ152)",
+   "lat": 41.306638,
+   "lng": 69.337388,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm87",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ257)",
+   "lat": 41.306364,
+   "lng": 69.337686,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm88",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ154)",
+   "lat": 41.310517,
+   "lng": 69.268876,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm89",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ150)",
+   "lat": 41.276484,
+   "lng": 69.204628,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm90",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ158)",
+   "lat": 41.271903,
+   "lng": 69.261703,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm91",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ161)",
+   "lat": 40.90342,
+   "lng": 69.644837,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm92",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ160)",
+   "lat": 41.337815,
+   "lng": 69.222761,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm93",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ411)",
+   "lat": 41.204906,
+   "lng": 69.323519,
+   "price": null,
+   "connectors": "GB/T DC + AC (gibrid)",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm94",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ172)",
+   "lat": 41.339281,
+   "lng": 69.206335,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm95",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ175)",
+   "lat": 41.325596,
+   "lng": 69.335734,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm96",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ176)",
+   "lat": 41.399613,
+   "lng": 69.554927,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm97",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ181)",
+   "lat": 41.217306,
+   "lng": 69.199023,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm98",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ178 UZ179 UZ398)",
+   "lat": 41.312569,
+   "lng": 69.294016,
+   "price": null,
+   "connectors": "160 kVt",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm99",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ180)",
+   "lat": 41.297958,
+   "lng": 69.311666,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm100",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ184)",
+   "lat": 41.328874,
+   "lng": 69.431597,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm101",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ387)",
+   "lat": 41.328796,
+   "lng": 69.431532,
+   "price": null,
+   "connectors": "GB/T DC + AC (gibrid)",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm102",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ188)",
+   "lat": 41.312016,
+   "lng": 69.317313,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm103",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ191 UZ192)",
+   "lat": 41.256281,
+   "lng": 69.156308,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm104",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ195)",
+   "lat": 41.324271,
+   "lng": 69.296082,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm105",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ198 UZ199 UZ200)",
+   "lat": 41.304015,
+   "lng": 69.305166,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm106",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ502)",
+   "lat": 41.303934,
+   "lng": 69.305354,
+   "price": null,
+   "connectors": "GB/T DC + AC (gibrid)",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm107",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ216)",
+   "lat": 41.304579,
+   "lng": 69.303673,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm108",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ215)",
+   "lat": 41.252305,
+   "lng": 69.322209,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm109",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ217)",
+   "lat": 41.29154,
+   "lng": 69.284555,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm110",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ222)",
+   "lat": 41.26011,
+   "lng": 69.223341,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm111",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ236 UZ237)",
+   "lat": 41.355891,
+   "lng": 69.230753,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm112",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ239)",
+   "lat": 41.095839,
+   "lng": 69.054648,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm113",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ248)",
+   "lat": 41.286451,
+   "lng": 69.274226,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm114",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ249)",
+   "lat": 41.24184,
+   "lng": 69.212947,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm115",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ354)",
+   "lat": 41.256636,
+   "lng": 69.43167,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm116",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ353 UZ355)",
+   "lat": 41.267602,
+   "lng": 69.242014,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm117",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ261)",
+   "lat": 41.35378,
+   "lng": 69.347046,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm118",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ260)",
+   "lat": 41.350885,
+   "lng": 69.331368,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm119",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ269 UZ270)",
+   "lat": 41.223679,
+   "lng": 69.208857,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm120",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ271)",
+   "lat": 41.371152,
+   "lng": 69.260818,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm121",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ277)",
+   "lat": 41.114778,
+   "lng": 69.068904,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm122",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ283 UZ283 UZ401 UZ402)",
+   "lat": 41.278285,
+   "lng": 69.214742,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm123",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ286)",
+   "lat": 41.307666,
+   "lng": 69.269225,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm124",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ289)",
+   "lat": 41.215753,
+   "lng": 69.219496,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm125",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ295 UZ296)",
+   "lat": 41.28491,
+   "lng": 69.185004,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm126",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ305 UZ306)",
+   "lat": 41.3556,
+   "lng": 69.375768,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm127",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ302)",
+   "lat": 41.402007,
+   "lng": 69.204105,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm128",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ307)",
+   "lat": 41.157087,
+   "lng": 69.047644,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm129",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ482)",
+   "lat": 41.15786,
+   "lng": 69.045757,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm130",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ308)",
+   "lat": 41.361684,
+   "lng": 69.289425,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm131",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ309)",
+   "lat": 41.308168,
+   "lng": 69.19337,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm132",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ310)",
+   "lat": 41.361257,
+   "lng": 69.302134,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm133",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ322)",
+   "lat": 41.300151,
+   "lng": 69.203769,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm134",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ327)",
+   "lat": 41.251185,
+   "lng": 69.35575,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm135",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ332)",
+   "lat": 41.358256,
+   "lng": 69.336593,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm136",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ331)",
+   "lat": 41.295197,
+   "lng": 69.225297,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm137",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ333)",
+   "lat": 41.327315,
+   "lng": 69.32493,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm138",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ335 UZ336)",
+   "lat": 41.321723,
+   "lng": 69.28312,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm139",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ391)",
+   "lat": 41.247648,
+   "lng": 69.208243,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm140",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ399)",
+   "lat": 41.236885,
+   "lng": 69.20929,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm141",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ430)",
+   "lat": 41.333334,
+   "lng": 69.375007,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm142",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ438)",
+   "lat": 41.367507,
+   "lng": 69.327109,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm143",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ446)",
+   "lat": 41.493294,
+   "lng": 69.588472,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm144",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ448)",
+   "lat": 41.347468,
+   "lng": 69.280913,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm145",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ453)",
+   "lat": 41.215345,
+   "lng": 69.215668,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm146",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ460)",
+   "lat": 41.372058,
+   "lng": 69.32305,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm147",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ461 UZ462)",
+   "lat": 41.313111,
+   "lng": 69.250188,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm148",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ476)",
+   "lat": 41.289932,
+   "lng": 69.320988,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm149",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ478)",
+   "lat": 41.304486,
+   "lng": 69.282924,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm150",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ479)",
+   "lat": 41.31964,
+   "lng": 69.227126,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm151",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ488 UZ489 UZ490 UZ491)",
+   "lat": 41.319512,
+   "lng": 69.250374,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm152",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ499)",
+   "lat": 41.337266,
+   "lng": 69.315153,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm153",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ507)",
+   "lat": 41.252273,
+   "lng": 69.252085,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm154",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ503)",
+   "lat": 41.282828,
+   "lng": 69.302709,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm155",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ508)",
+   "lat": 41.237184,
+   "lng": 69.213504,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm156",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ515 UZ516)",
+   "lat": 41.301357,
+   "lng": 69.247724,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm157",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ517 UZ518)",
+   "lat": 41.351311,
+   "lng": 69.246151,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm158",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ520)",
+   "lat": 41.098476,
+   "lng": 69.039749,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm159",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ521)",
+   "lat": 41.133513,
+   "lng": 69.082051,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm160",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ533)",
+   "lat": 41.226499,
+   "lng": 69.127567,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm161",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ544)",
+   "lat": 41.242119,
+   "lng": 69.219269,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm162",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ545)",
+   "lat": 41.303726,
+   "lng": 69.315475,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm163",
+   "operatorId": "toshelektro",
+   "name": "TOSHELECTROAPPARAT",
+   "lat": 41.360026,
+   "lng": 69.28505,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm164",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ549)",
+   "lat": 41.293918,
+   "lng": 69.264555,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm165",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ550)",
+   "lat": 41.276686,
+   "lng": 69.245119,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm166",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ551)",
+   "lat": 41.366537,
+   "lng": 69.286836,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm167",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ606)",
+   "lat": 41.312379,
+   "lng": 69.283373,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm168",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ615)",
+   "lat": 41.286841,
+   "lng": 69.339298,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm169",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ616 UZ617)",
+   "lat": 41.263671,
+   "lng": 69.265768,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm170",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ618 UZ619)",
+   "lat": 41.264728,
+   "lng": 69.267433,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm171",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ557)",
+   "lat": 41.303533,
+   "lng": 69.233465,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm172",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ558)",
+   "lat": 41.316741,
+   "lng": 69.356655,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm173",
+   "operatorId": "tokbor",
+   "name": "TOKBOR",
+   "lat": 41.280657,
+   "lng": 69.242065,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm174",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ624 UZ558)",
+   "lat": 41.277627,
+   "lng": 69.274513,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm175",
+   "operatorId": "tokbor",
+   "name": "TOKBOR",
+   "lat": 41.321755,
+   "lng": 69.2947,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm176",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ561)",
+   "lat": 41.203176,
+   "lng": 69.21417,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm177",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ563)",
+   "lat": 41.319693,
+   "lng": 69.301308,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm178",
+   "operatorId": "tokbor",
+   "name": "TOKBOR (UZ625)",
+   "lat": 41.353235,
+   "lng": 69.149121,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm179",
+   "operatorId": "toshelektro",
+   "name": "TOSHELECTROAPPARAT",
+   "lat": 41.3552,
+   "lng": 69.344504,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm180",
+   "operatorId": "toshelektro",
+   "name": "TOSHELECTROAPPARAT",
+   "lat": 41.324107,
+   "lng": 69.157714,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm181",
+   "operatorId": "ndcharger",
+   "name": "ND CHARGER",
+   "lat": 41.37278,
+   "lng": 69.310829,
+   "price": 2300,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm182",
+   "operatorId": "ndcharger",
+   "name": "ND CHARGER",
+   "lat": 41.372744,
+   "lng": 69.31085,
+   "price": 2300,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm183",
+   "operatorId": "tezroq",
+   "name": "Tezroq",
+   "lat": 41.226411,
+   "lng": 69.236486,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm184",
+   "operatorId": "protok",
+   "name": "PRO-TOK",
+   "lat": 41.356039,
+   "lng": 69.203884,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm185",
+   "operatorId": "protok",
+   "name": "PRO-TOK",
+   "lat": 41.341693,
+   "lng": 69.336972,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm189",
+   "operatorId": "spectre",
+   "name": "SPEKTR",
+   "lat": 41.280185,
+   "lng": 69.224295,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm191",
+   "operatorId": "tokbor",
+   "name": "TOKBOR",
+   "lat": 41.329125,
+   "lng": 69.27955,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm192",
+   "operatorId": "tokbor",
+   "name": "TOKBOR",
+   "lat": 41.291897,
+   "lng": 69.256907,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm193",
+   "operatorId": "tokbor",
+   "name": "TOKBOR",
+   "lat": 41.287814,
+   "lng": 69.243033,
+   "price": null,
+   "connectors": "",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat, chegirma va tungi tarif (00:00–05:00) 1 900 so'm — aniq narx ilovada Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm194",
+   "operatorId": "kwatt",
+   "name": "KWatt",
+   "lat": 41.311192,
+   "lng": 69.328096,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "osm199",
+   "operatorId": "megawatt",
+   "name": "Megawatt Energy",
+   "lat": 41.225625,
+   "lng": 69.144625,
+   "price": null,
+   "connectors": "",
+   "note": "Manba: OpenStreetMap"
+  },
+  {
+   "id": "tb-UZ857",
+   "operatorId": "tokbor",
+   "name": "TOKBOR — Diet Bistro 80kW (UZ857)",
+   "lat": 41.257238,
+   "lng": 69.209234,
+   "price": 2950,
+   "connectors": "GB/T DC 80 kVt ×2",
+   "note": "Chegirmada 2 250, tunda 1 900 so'm. Manba: TOKBOR ilovasi, 17.12.2026"
+  },
+  {
+   "id": "tb-UZ1008",
+   "operatorId": "tokbor",
+   "name": "TOKBOR — Lukoil Ippodrom АЗС 120kW (UZ1008)",
+   "lat": 41.248513,
+   "lng": 69.178734,
+   "price": 2950,
+   "connectors": "GB/T DC 120 kVt ×2",
+   "note": "Chegirmada 2 350 so'm. Manba: TOKBOR ilovasi, 17.12.2026"
+  },
+  {
+   "id": "tb-UZ767",
+   "operatorId": "tokbor",
+   "name": "TOKBOR — Lukoil Ippodrom АЗС 20kW (UZ767 UZ770)",
+   "lat": 41.248513,
+   "lng": 69.178734,
+   "price": 2850,
+   "connectors": "GB/T 20 kVt",
+   "note": "Chegirmada 2 250 so'm. Manba: TOKBOR ilovasi, 17.12.2026"
+  },
+  {
+   "id": "tb-UZ931",
+   "operatorId": "tokbor",
+   "name": "TOKBOR — Best Med Clinic 120kW (UZ931)",
+   "lat": 41.270337,
+   "lng": 69.210516,
+   "price": null,
+   "connectors": "GB/T DC 120 kVt ×2",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat — aniq narx ilovada. Manba: TOKBOR ilovasi, 17.12.2026"
+  },
+  {
+   "id": "tb-UZ721",
+   "operatorId": "tokbor",
+   "name": "TOKBOR — Bunyodkor 20kW (UZ721)",
+   "lat": 41.274012,
+   "lng": 69.207297,
+   "price": null,
+   "connectors": "GB/T 20 kVt",
+   "note": "TOKBOR tarifi: 2 850–2 950 so'm/kVt·soat — aniq narx ilovada. Manba: TOKBOR ilovasi, 17.12.2026"
+  }
+ ]
 }
